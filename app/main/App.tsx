@@ -5,7 +5,7 @@ import Empty from "@/components/empty"
 import Chart from "./modules/chart"
 import Basic from "./modules/basic"
 import { Separator } from "@/components/ui/separator"
-import Header from "./modules/header"
+import Header from "@/components/header"
 
 export default function App() {
   const { data, isLoading } = useLaunchpadsStats()
